@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://rainhuang0220.github.io/whereToken/profile/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rainhuang0220/rainhuang0220/main/wheretoken/preview-dark.svg?v=188721e284b13e6dcae13714f9a516a0d8b308de307c5df8c3dbabeb407bc117-99684e2cc1e1131d2abe18c968660ce6de9cc22d19bac57a223bba0e2ee02379">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rainhuang0220/rainhuang0220/main/wheretoken/preview-light.svg?v=188721e284b13e6dcae13714f9a516a0d8b308de307c5df8c3dbabeb407bc117-99684e2cc1e1131d2abe18c968660ce6de9cc22d19bac57a223bba0e2ee02379">
-      <img src="https://raw.githubusercontent.com/rainhuang0220/rainhuang0220/main/wheretoken/preview-light.svg?v=188721e284b13e6dcae13714f9a516a0d8b308de307c5df8c3dbabeb407bc117-99684e2cc1e1131d2abe18c968660ce6de9cc22d19bac57a223bba0e2ee02379" width="800" alt="Coding activity snapshot: 32.15B measured tokens, partial coverage, updated December 27, 2026">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rainhuang0220/rainhuang0220/main/wheretoken/preview-dark.svg?v=7a02f73bbb10682f293f3a16e232e864c99d531b7a055b0f1db4731f62ac2d4b-3f3f05f1a49a22408c722505701c4b35d715dff2b2d6822a8228689eb1b9ee00">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rainhuang0220/rainhuang0220/main/wheretoken/preview-light.svg?v=7a02f73bbb10682f293f3a16e232e864c99d531b7a055b0f1db4731f62ac2d4b-3f3f05f1a49a22408c722505701c4b35d715dff2b2d6822a8228689eb1b9ee00">
+      <img src="https://raw.githubusercontent.com/rainhuang0220/rainhuang0220/main/wheretoken/preview-light.svg?v=7a02f73bbb10682f293f3a16e232e864c99d531b7a055b0f1db4731f62ac2d4b-3f3f05f1a49a22408c722505701c4b35d715dff2b2d6822a8228689eb1b9ee00" width="800" alt="Coding activity snapshot: 32.23B measured tokens, partial coverage, updated December 27, 2026">
     </picture>
   </a>
 </p>
